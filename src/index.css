@@ -1,0 +1,16 @@
+body {
+  background: lightseagreen;
+  margin: 0;
+  padding: 0;
+}
+
+input {
+  padding: 6px;
+  margin: 5px;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 5px;
+  cursor: pointer;
+}
